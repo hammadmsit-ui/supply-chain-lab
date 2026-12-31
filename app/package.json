@@ -1,0 +1,10 @@
+{
+  "name": "supply-chain-lab",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Tiny app for a container supply chain security lab.",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
